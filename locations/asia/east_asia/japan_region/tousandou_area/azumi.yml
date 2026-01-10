@@ -1,19 +1,15 @@
 #imported from EU4 file: history/provinces/4188 - Shinano.txt
-2.1.1:
-  owner: OWAR
-  controller: OWAR
-  cores:
-    OWAR: yes
-  resource: livestock
+#Edit by Raun139
+2.1.1: #律令制の「尾張国」成立以前であり、国家として一括領有できる勢力は確認しにくいため空白（This predates the establishment of “Owari Province” under the ritsuryō system, and since it is difficult to identify any power that could hold the area as a unified state, it is left blank.）
+  resource: cotton
   pops:
     - religion: shinto
       estate: peasant
       size: 1000
-320.1.1:
+350: #4世紀中頃の築造である前方後円墳・森将軍塚古墳がある（There is a keyhole-shaped kofun, the Mori Shōgunzuka Kofun, which was built in the mid-4th century.）
   owner: YMT
   controller: YMT
   cores:
-    OWAR: no
     YMT: yes
 500.1.1:
   pops:
@@ -23,16 +19,16 @@
   pops:
     - estate: peasant
       size: 1000
-712.1.1:
-  pops:
-    - estate: peasant
-      size: 1000
-794.1.1:
+701: #大宝律令の制定で国支配が確立(Provincial governance was consolidated with the enactment of the Taihō Code.)
   owner: JAP
   controller: JAP
   cores:
     YMT: no
     JAP: yes
+712.1.1:
+  pops:
+    - estate: peasant
+      size: 1000
 1160.2.5:
   owner: MINM
   controller: MINM

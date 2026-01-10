@@ -1,36 +1,30 @@
 #imported from EU4 file: history/provinces/1835 - Mino.txt
-2.1.1:
-  owner: OWAR
-  controller: OWAR
-  cores:
-    OWAR: yes
-  resource: grain
+#Edit by Raun139
+2.1.1: #律令制の「尾張国」成立以前であり、国家として一括領有できる勢力は確認しにくいため空白（This predates the establishment of “Owari Province” under the ritsuryō system, and since it is difficult to identify any power that could hold the area as a unified state, it is left blank.）
+  resource: rice
   pops:
     - religion: shinto
       estate: peasant
       size: 1000
-320.1.1:
+450: #赤保木古墳群や冬頭王塚古墳が5世紀のものと推定される（The Akabogi Kofun Cluster and the Fuyutō Ōzuka Kofun are estimated to date to the 5th century.）https://www.city.takayama.lg.jp/kurashi/1000021/1000119/1000847/1000954/1000966.html https://www.city.takayama.lg.jp/kurashi/1000021/1000119/1000847/1000954/1000982.html
   owner: YMT
   controller: YMT
   cores:
-    OWAR: no
     YMT: yes
 607.1.1:
   pops:
     - estate: peasant
       size: 1000
-700.1.1:
-  resource: paper
-712.1.1:
-  pops:
-    - estate: peasant
-      size: 1000
-794.1.1:
+701: #大宝律令の制定で国支配が確立(Provincial governance was consolidated with the enactment of the Taihō Code.)
   owner: JAP
   controller: JAP
   cores:
     YMT: no
     JAP: yes
+712.1.1:
+  pops:
+    - estate: peasant
+      size: 1000
 1040.1.1:
   owner: TKI
   controller: TKI

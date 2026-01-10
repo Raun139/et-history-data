@@ -1,28 +1,30 @@
 #imported from EU4 file: history/provinces/1020 - Yamashiro.txt
+#Edit by Raun139
 2.1.1:
-  owner: YMT
-  controller: YMT
-  cores:
-    YMT: yes
-  resource: silk
+  resource: rice
   pops:
     - religion: shinto
       estate: peasant
       size: 1000
+350: #和邇大塚山古墳が築造年代を350–400と推定されている(The construction date of the Wani Ōtsukayama Kofun is estimated to be 350–400.) https://www.city.otsu.lg.jp/bz/a/01/02/60658.html
+  owner: YMT
+  controller: YMT
+  cores:
+    YMT: yes
 607.1.1:
   pops:
     - estate: peasant
       size: 1000
-712.1.1:
-  pops:
-    - estate: peasant
-      size: 1000
-794.1.1:
+701: #大宝律令の制定で国支配が確立(Provincial governance was consolidated with the enactment of the Taihō Code.)
   owner: JAP
   controller: JAP
   cores:
     YMT: no
     JAP: yes
+712.1.1:
+  pops:
+    - estate: peasant
+      size: 1000
 1338.2.23:
   owner: ASK
   controller: ASK

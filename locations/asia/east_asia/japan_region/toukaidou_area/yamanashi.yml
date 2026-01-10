@@ -1,20 +1,17 @@
 #imported from EU4 file: history/provinces/1029 - Kai.txt
-2.1.1:
-  owner: KENO
-  controller: KENO
-  cores:
-    KENO: yes
-  resource: livestock
+#Edit by Raun139
+2.1.1: #甲斐は毛野の領域に入らない（Kai does not fall within Keno’s territory.）
+  resource: goods_gold
   pops:
     - religion: shinto
       estate: peasant
       size: 1000
-500.1.1:
+380: #東日本最大級の前方後円墳・甲斐銚子塚古墳は4世紀後半の築造とされる（Kai Chōshizuka Kofun—one of the largest keyhole-shaped kofun in eastern Japan—is considered to have been constructed in the late 4th century.）
   owner: YMT
   controller: YMT
   cores:
-    KENO: no
     YMT: yes
+500.1.1:
   pops:
     - estate: peasant
       size: 1000
@@ -22,16 +19,16 @@
   pops:
     - estate: peasant
       size: 1000
-712.1.1:
-  pops:
-    - estate: peasant
-      size: 1000
-794.1.1:
+701: #大宝律令の制定で国支配が確立(Provincial governance was consolidated with the enactment of the Taihō Code.)
   owner: JAP
   controller: JAP
   cores:
     YMT: no
     JAP: yes
+712.1.1:
+  pops:
+    - estate: peasant
+      size: 1000
 1130.1.1:
   owner: TKD
   controller: TKD

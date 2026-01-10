@@ -1,20 +1,23 @@
 #imported from EU4 file: history/provinces/1024 - Echigo.txt
+#Edit by Raun139
 2.1.1:
-  owner: KOSH
-  controller: KOSH
-  cores:
-    KOSH: yes
-  resource: grain
+  resource: salt
   pops:
     - religion: shinto
       estate: peasant
       size: 1000
-500.1.1:
+150: #北陸の特徴的な古墳である四隅突出型墳丘墓（出雲の領域にも存在）は弥生時代後期後半～終末期（2世紀～3世紀前半）に集中という情報がある(There is information that the corner-protruding mound tombs (yosumi-tosshutsugata funkyūbo), which are characteristic of Hokuriku (and also exist in the Izumo region), are concentrated in the latter part of the late Yayoi period through the final phase (from the 2nd century to the first half of the 3rd century).) 「コシの四隅突出型墳丘墓」金沢大学
+  owner: KOSH
+  controller: KOSH
+  cores:
+    KOSH: yes
+380: #観音平・天神堂古墳群に古墳時代前期（3世紀後半）まで遡りうる前方後円墳があるが、他の北陸道に合わせた（The Kannondaira–Tenjindō Kofun Cluster includes a keyhole-shaped kofun that may date back as far as the Early Kofun period (late 3rd century), but it was aligned with the rest of the Hokurikudō.）
   owner: YMT
   controller: YMT
   cores:
-    KOSH: no
     YMT: yes
+    KOSH: no
+500.1.1:
   pops:
     - estate: peasant
       size: 1000
@@ -22,6 +25,12 @@
   pops:
     - estate: peasant
       size: 1000
+701: #大宝律令の制定で国支配が確立(Provincial governance was consolidated with the enactment of the Taihō Code.)
+  owner: JAP
+  controller: JAP
+  cores:
+    YMT: no
+    JAP: yes
 712.1.1:
   pops:
     - estate: peasant
@@ -30,12 +39,6 @@
   pops:
     - estate: peasant
       size: 1000
-794.1.1:
-  owner: JAP
-  controller: JAP
-  cores:
-    YMT: no
-    JAP: yes
 1040.1.1:
   owner: JO00
   controller: JO00

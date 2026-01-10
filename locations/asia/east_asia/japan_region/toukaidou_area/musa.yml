@@ -1,24 +1,26 @@
 #imported from EU4 file: history/provinces/4190 - Shimousa.txt
-2.1.1:
-  owner: EMIS
-  controller: EMIS
-  cores:
-    EMIS: yes
-  resource: fish
+#Edit by Raun139
+2.1.1: #「蝦夷」は国家名ではなく中央政権側の対外呼称であり、ロケーションを所有する国家といえない(“Emishi” is not a state name but an exonym used by the central government, so it cannot be considered a state that owns locations.)
+  resource: lumber
   pops:
     - religion: mari_paganism
       estate: peasant
       size: 1000
+380: #上総の神門5号墳は、前方部が短いなど「畿内の出現期古墳に似る」形態で、3世紀前半には築造されたことから早い段階でヤマト王権と結びつきがあったと考えられる。（The Kaminoto No. 5 Kofun in Kazusa has a form that “resembles the earliest kofun in the Kinai,” such as having a short front section, and since it was built in the early 3rd century, it is considered that it had ties to the Yamato polity from an early stage.）https://www.pref.chiba.lg.jp/kyouiku/bunkazai/bunkazai/p411-072.html
+  owner: YMT
+  controller: YMT
+  cores:
+    YMT: yes
 607.1.1:
   pops:
     - estate: peasant
       size: 1000
-650.1.1:
-  owner: YMT
-  controller: YMT
+701: #大宝律令の制定で国支配が確立(Provincial governance was consolidated with the enactment of the Taihō Code.)
+  owner: JAP
+  controller: JAP
   cores:
-    EMIS: no
-    YMT: yes
+    YMT: no
+    JAP: yes
 712.1.1:
   pops:
     - estate: peasant
@@ -27,12 +29,6 @@
   pops:
     - estate: peasant
       size: 1000
-794.1.1:
-  owner: JAP
-  controller: JAP
-  cores:
-    YMT: no
-    JAP: yes
 940.1.1:
   owner: CBA
   controller: CBA

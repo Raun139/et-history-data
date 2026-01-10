@@ -1,20 +1,17 @@
 #imported from EU4 file: history/provinces/4189 - Sagami.txt
-2.1.1:
-  owner: KENO
-  controller: KENO
-  cores:
-    KENO: yes
+#Edit by Raun139
+2.1.1: #相模は毛野の領域に入らない（Sagami does not fall within Keno’s territory.）
   resource: iron
   pops:
     - religion: shinto
       estate: peasant
       size: 1000
-500.1.1:
+380: #長柄桜山古墳群は、4世紀後半ごろの築造で、前方後円墳がある（The Nagara Sakurayama Kofun Cluster was built around the late 4th century and includes keyhole-shaped kofun.）
   owner: YMT
   controller: YMT
   cores:
-    KENO: no
     YMT: yes
+500.1.1:
   pops:
     - estate: peasant
       size: 1000
@@ -22,16 +19,16 @@
   pops:
     - estate: peasant
       size: 1000
-712.1.1:
-  pops:
-    - estate: peasant
-      size: 1000
-794.1.1:
+701: #大宝律令の制定で国支配が確立(Provincial governance was consolidated with the enactment of the Taihō Code.)
   owner: JAP
   controller: JAP
   cores:
     YMT: no
     JAP: yes
+712.1.1:
+  pops:
+    - estate: peasant
+      size: 1000
 1156.8.16:
   owner: MINM
   controller: MINM

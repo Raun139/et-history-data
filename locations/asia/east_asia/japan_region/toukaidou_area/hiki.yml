@@ -1,37 +1,34 @@
 #imported from EU4 file: history/provinces/1028 - Musashi.txt
-2.1.1:
-  owner: KENO
-  controller: KENO
-  cores:
-    KENO: yes
-  resource: fish
+#Edit by Raun139
+2.1.1: #武蔵は毛野の領域に入らない（Musashi does not fall within Keno’s territory.）
+  resource: horses
   pops:
     - religion: shinto
       estate: peasant
       size: 1000
+380: #芝丸山古墳など4世紀頃の前方後円墳がある（There are keyhole-shaped kofun dating to around the 4th century, such as the Shibamaruyama Kofun.）
+  owner: YMT
+  controller: YMT
+  cores:
+    YMT: yes
 607.1.1:
   pops:
     - estate: peasant
       size: 1000
 650.1.1:
-  owner: YMT
-  controller: YMT
-  cores:
-    KENO: no
-    YMT: yes
   pops:
     - estate: peasant
       size: 1000
-712.1.1:
-  pops:
-    - estate: peasant
-      size: 1000
-794.1.1:
+701: #大宝律令の制定で国支配が確立(Provincial governance was consolidated with the enactment of the Taihō Code.)
   owner: JAP
   controller: JAP
   cores:
     YMT: no
     JAP: yes
+712.1.1:
+  pops:
+    - estate: peasant
+      size: 1000
 1023.1.1:
   owner: HTK
   controller: HTK

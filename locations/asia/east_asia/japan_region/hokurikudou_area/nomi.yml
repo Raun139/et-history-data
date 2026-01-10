@@ -1,20 +1,23 @@
 #imported from EU4 file: history/provinces/1837 - Etchu.txt
-2.1.1:
-  owner: KOSH
-  controller: KOSH
-  cores:
-    KOSH: yes
-  resource: grain
+#Edit by Raun139
+2.1.1: 
+  resource: clay
   pops:
     - religion: shinto
       estate: peasant
       size: 1000
-500.1.1:
+150: #北陸の特徴的な古墳である四隅突出型墳丘墓（出雲の領域にも存在）は弥生時代後期後半～終末期（2世紀～3世紀前半）に集中という情報がある(There is information that the corner-protruding mound tombs (yosumi-tosshutsugata funkyūbo), which are characteristic of Hokuriku (and also exist in the Izumo region), are concentrated in the latter part of the late Yayoi period through the final phase (from the 2nd century to the first half of the 3rd century).) 「コシの四隅突出型墳丘墓」金沢大学
+  owner: KOSH
+  controller: KOSH
+  cores:
+    KOSH: yes
+380: #前方後円墳である能美古墳群・秋常山1号墳が4世紀後半頃の築造とされる（The Akitsuneyama No. 1 Kofun in the Nomi Kofun Cluster, a keyhole-shaped kofun, is considered to have been built around the late 4th century.）https://www.city.nomi.ishikawa.jp/www/contents/1556174850772/index.html
   owner: YMT
   controller: YMT
   cores:
-    KOSH: no
     YMT: yes
+    KOSH: no
+500.1.1:
   pops:
     - estate: peasant
       size: 1000
@@ -22,16 +25,16 @@
   pops:
     - estate: peasant
       size: 1000
-712.1.1:
-  pops:
-    - estate: peasant
-      size: 1000
-794.1.1:
+701: #大宝律令の制定で国支配が確立(Provincial governance was consolidated with the enactment of the Taihō Code.)
   owner: JAP
   controller: JAP
   cores:
     YMT: no
     JAP: yes
+712.1.1:
+  pops:
+    - estate: peasant
+      size: 1000
 940.1.1:
   owner: SAIT
   controller: SAIT

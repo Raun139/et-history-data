@@ -1,24 +1,32 @@
 #imported from EU4 file: history/provinces/4191 - Shimotsuke.txt
-2.1.1:
-  owner: KENO
-  controller: KENO
-  cores:
-    KENO: yes
-  resource: grain
+#Edit by Raun139
+2.1.1: #毛野の成立時期は未詳（勢力として採用するかも微妙）だが、他勢力より早く形成されていたという資料はない。(The timing of Keno’s formation is unclear (and it is debatable whether to include it as a polity at all), and there are no sources indicating that it was formed earlier than other powers.)
+  resource: copper
   pops:
     - religion: mari_paganism
       estate: peasant
       size: 1000
+350: #毛野の勢力としての成立時期は不明。日本語Wikipediaの推定を採用した。(The time when Keno emerged as a power is unknown. I adopted the estimate given on Japanese Wikipedia.) https://ja.wikipedia.org/wiki/%E6%AF%9B%E9%87%8E
+  owner: KENO
+  controller: KENO
+  cores:
+    KENO: yes
+420: #4世紀代と思われる前方後円墳・小曽根浅間山古墳がある。ヤマトへの移譲は下野とタイミングを合わせた（There is a keyhole-shaped kofun, the Kosone Asamayama Kofun, thought to date to the 4th century. The transfer to Yamato was aligned with the timing for Shimotsuke.）https://www.city.ashikaga.tochigi.jp/education/000029/000169/000627/p000817.html
+  owner: YMT
+  controller: YMT
+  cores:
+    YMT: yes
+    KENO: no
 607.1.1:
   pops:
     - estate: peasant
       size: 1000
-650.1.1:
-  owner: YMT
-  controller: YMT
+701: #大宝律令の制定で国支配が確立(Provincial governance was consolidated with the enactment of the Taihō Code.)
+  owner: JAP
+  controller: JAP
   cores:
-    KENO: no
-    YMT: yes
+    YMT: no
+    JAP: yes
 712.1.1:
   pops:
     - estate: peasant
@@ -27,12 +35,6 @@
   pops:
     - estate: peasant
       size: 1000
-794.1.1:
-  owner: JAP
-  controller: JAP
-  cores:
-    YMT: no
-    JAP: yes
 999.9.2:
   owner: MINM
   controller: MINM

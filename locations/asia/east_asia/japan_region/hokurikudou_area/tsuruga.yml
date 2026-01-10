@@ -1,20 +1,17 @@
 #imported from EU4 file: history/provinces/1023 - Echizen.txt
-2.1.1:
-  owner: KOSH
-  controller: KOSH
-  cores:
-    KOSH: yes
-  resource: silk
+#Edit by Raun139
+2.1.1: #若狭国は越の国の領域から除外されることが多い（Wakasa Province is often excluded from the territory of Koshi no Kuni.）　参考：コトバンク https://kotobank.jp/word/%E8%B6%8A%E5%9B%BD-64725
+  resource: fish
   pops:
     - religion: shinto
       estate: peasant
       size: 1000
-500.1.1:
+350: #松岡古墳群の前方後円墳・手繰ヶ城山古墳が4世紀中葉頃の築造（The keyhole-shaped Teguriga-jōyama Kofun in the Matsuoka Kofun Cluster was built around the mid-4th century.）
   owner: YMT
   controller: YMT
   cores:
-    KOSH: no
     YMT: yes
+500.1.1:
   pops:
     - estate: peasant
       size: 1000
@@ -22,16 +19,16 @@
   pops:
     - estate: peasant
       size: 1000
-712.1.1:
-  pops:
-    - estate: peasant
-      size: 1000
-794.1.1:
+701: #大宝律令の制定で国支配が確立(Provincial governance was consolidated with the enactment of the Taihō Code.)
   owner: JAP
   controller: JAP
   cores:
     YMT: no
     JAP: yes
+712.1.1:
+  pops:
+    - estate: peasant
+      size: 1000
 900.1.1:
   resource: paper
 940.1.1:
