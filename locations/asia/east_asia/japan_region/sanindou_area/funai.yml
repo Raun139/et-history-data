@@ -1,34 +1,30 @@
 #imported from EU4 file: history/provinces/4185 - Tango.txt
-2.1.1:
-  owner: IZUM
-  controller: IZUM
-  cores:
-    IZUM: yes
-  resource: fish
+#Edit by Raun139
+2.1.1: #丹波は出雲の領域に含まれない(Tamba is not included in Izumo’s territory.)
+  resource: legumes
   pops:
     - religion: shinto
       estate: peasant
       size: 1000
-530.1.1:
+250: #黒田古墳が3世紀半ば頃に造られた全長52mの前方後円墳(The Kuroda Kofun is a keyhole-shaped kofun about 52 meters long, built around the mid-3rd century.)https://nantan-museum.jp/wp/gallery/
   owner: YMT
   controller: YMT
   cores:
-    IZUM: no
     YMT: yes
 580.1.1:
   pops:
     - estate: peasant
       size: 1000
-712.1.1:
-  pops:
-    - estate: peasant
-      size: 1000
-794.1.1:
+701: #大宝律令の制定で国支配が確立(Provincial governance was consolidated with the enactment of the Taihō Code.)
   owner: JAP
   controller: JAP
   cores:
     YMT: no
     JAP: yes
+712.1.1:
+  pops:
+    - estate: peasant
+      size: 1000
 1160.2.5:
   owner: TAIR
   controller: TAIR

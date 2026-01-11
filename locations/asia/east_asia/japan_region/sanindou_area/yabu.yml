@@ -1,34 +1,30 @@
 #imported from EU4 file: history/provinces/1830 - Tajima.txt
-2.1.1:
-  owner: IZUM
-  controller: IZUM
-  cores:
-    IZUM: yes
-  resource: grain
+#Edit by Raun139
+2.1.1: #但馬は出雲の領域に含まれない(Tajima is not included in Izumo’s territory.)
+  resource: silver
   pops:
     - religion: shinto
       estate: peasant
       size: 1000
-530.1.1:
+280: #隣国の因幡で3世紀末の前方後円墳・本高１４号墳が確認される(In the neighboring province of Inaba, the Mototaka No. 14 Kofun—a keyhole-shaped kofun from the late 3rd century—has been identified.)　https://www.pref.tottori.lg.jp/311410.htm
   owner: YMT
   controller: YMT
   cores:
-    IZUM: no
     YMT: yes
 580.1.1:
   pops:
     - estate: peasant
       size: 1000
-712.1.1:
-  pops:
-    - estate: peasant
-      size: 1000
-794.1.1:
+701: #大宝律令の制定で国支配が確立(Provincial governance was consolidated with the enactment of the Taihō Code.)
   owner: JAP
   controller: JAP
   cores:
     YMT: no
     JAP: yes
+712.1.1:
+  pops:
+    - estate: peasant
+      size: 1000
 1040.1.1:
   owner: ASA
   controller: ASA
